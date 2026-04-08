@@ -1,18 +1,36 @@
 # Caption Generator
 
-This project generates captions for images using the BLIP model from HuggingFace.
+Automatically generate natural-language captions for images using the [BLIP model](https://huggingface.co/Salesforce/blip-image-captioning-base) from HuggingFace.
 
-## Files
-- Caption_generator.ipynb → Jupyter Notebook with code + results
-- requirements.txt → dependencies
+---
 
-## How to Run
-1. Install requirements:
+## Quick start
+
+1. **Install dependencies**
+```bash
    pip install -r requirements.txt
-2. Open Jupyter Notebook:
+```
+
+2. **Launch the notebook**
+```bash
    jupyter notebook Caption_generator.ipynb
-3. Run all cells
+```
+
+3. **Run all cells** — done.
+
+---
+
+## Project structure
+
+| File | Description |
+|------|-------------|
+| `Caption_generator.ipynb` | Notebook with full pipeline and example outputs |
+| `requirements.txt` | Python dependencies |
+
+---
 
 ## Example
-Input: 🦜 (parrot image)  
-Output: "A parrot with green wings sitting on a branch."
+
+**Input:** Parrot image
+
+**Output:** *"A parrot with green wings sitting on a branch."*
